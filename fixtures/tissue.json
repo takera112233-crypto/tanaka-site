@@ -1,0 +1,62 @@
+[
+ {
+  "itemName": "サンプル ボックスティッシュ 200組 5箱×12パック",
+  "itemPrice": 4280,
+  "itemUrl": "https://example.com/tissue/0",
+  "affiliateUrl": "https://example.com/tissue/0?aff=sample",
+  "shopName": "サンプル店1",
+  "reviewAverage": 4.33,
+  "reviewCount": 3963,
+  "postageFlag": 1,
+  "availability": 1,
+  "mediumImageUrls": []
+ },
+ {
+  "itemName": "サンプル ティッシュ 150組 60箱入 ケース",
+  "itemPrice": 3980,
+  "itemUrl": "https://example.com/tissue/1",
+  "affiliateUrl": "https://example.com/tissue/1?aff=sample",
+  "shopName": "サンプル店2",
+  "reviewAverage": 4.07,
+  "reviewCount": 6975,
+  "postageFlag": 0,
+  "availability": 1,
+  "mediumImageUrls": []
+ },
+ {
+  "itemName": "サンプル ティッシュ 160組 5箱×10パック",
+  "itemPrice": 3280,
+  "itemUrl": "https://example.com/tissue/2",
+  "affiliateUrl": "https://example.com/tissue/2?aff=sample",
+  "shopName": "サンプル店3",
+  "reviewAverage": 4.05,
+  "reviewCount": 2048,
+  "postageFlag": 0,
+  "availability": 1,
+  "mediumImageUrls": []
+ },
+ {
+  "itemName": "サンプル 保湿ティッシュ 200組 3箱×8パック",
+  "itemPrice": 3980,
+  "itemUrl": "https://example.com/tissue/3",
+  "affiliateUrl": "https://example.com/tissue/3?aff=sample",
+  "shopName": "サンプル店4",
+  "reviewAverage": 4.76,
+  "reviewCount": 1033,
+  "postageFlag": 0,
+  "availability": 1,
+  "mediumImageUrls": []
+ },
+ {
+  "itemName": "サンプル ティッシュ 180組 5箱 12パック",
+  "itemPrice": 4580,
+  "itemUrl": "https://example.com/tissue/4",
+  "affiliateUrl": "https://example.com/tissue/4?aff=sample",
+  "shopName": "サンプル店5",
+  "reviewAverage": 4.46,
+  "reviewCount": 6519,
+  "postageFlag": 1,
+  "availability": 1,
+  "mediumImageUrls": []
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "itemName": "サンプル トイレットペーパー ダブル 30m 12ロール×6パック",
+  "itemPrice": 3480,
+  "itemUrl": "https://example.com/toilet-paper/0",
+  "affiliateUrl": "https://example.com/toilet-paper/0?aff=sample",
+  "shopName": "サンプル店1",
+  "reviewAverage": 4.26,
+  "reviewCount": 2491,
+  "postageFlag": 1,
+  "availability": 1,
+  "mediumImageUrls": []
+ },
+ {
+  "itemName": "サンプル 3倍巻き シングル 150m 4ロール×12パック",
+  "itemPrice": 5980,
+  "itemUrl": "https://example.com/toilet-paper/1",
+  "affiliateUrl": "https://example.com/toilet-paper/1?aff=sample",
+  "shopName": "サンプル店2",
+  "reviewAverage": 4.32,
+  "reviewCount": 811,
+  "postageFlag": 0,
+  "availability": 1,
+  "mediumImageUrls": []
+ },
+ {
+  "itemName": "サンプル ダブル 50m 12ロール 8パック",
+  "itemPrice": 5280,
+  "itemUrl": "https://example.com/toilet-paper/2",
+  "affiliateUrl": "https://example.com/toilet-paper/2?aff=sample",
+  "shopName": "サンプル店3",
+  "reviewAverage": 4.06,
+  "reviewCount": 8799,
+  "postageFlag": 0,
+  "availability": 1,
+  "mediumImageUrls": []
+ },
+ {
+  "itemName": "サンプル 2倍巻き 60m 6ロール×8パック",
+  "itemPrice": 4380,
+  "itemUrl": "https://example.com/toilet-paper/3",
+  "affiliateUrl": "https://example.com/toilet-paper/3?aff=sample",
+  "shopName": "サンプル店4",
+  "reviewAverage": 4.08,
+  "reviewCount": 970,
+  "postageFlag": 0,
+  "availability": 1,
+  "mediumImageUrls": []
+ },
+ {
+  "itemName": "サンプル 再生紙 シングル 55m 12ロール×6パック",
+  "itemPrice": 3980,
+  "itemUrl": "https://example.com/toilet-paper/4",
+  "affiliateUrl": "https://example.com/toilet-paper/4?aff=sample",
+  "shopName": "サンプル店5",
+  "reviewAverage": 4.73,
+  "reviewCount": 3537,
+  "postageFlag": 1,
+  "availability": 1,
+  "mediumImageUrls": []
+ },
+ {
+  "itemName": "サンプル 2倍巻き 12ロール",
+  "itemPrice": 980,
+  "itemUrl": "https://example.com/toilet-paper/5",
+  "affiliateUrl": "https://example.com/toilet-paper/5?aff=sample",
+  "shopName": "サンプル店6",
+  "reviewAverage": 4.03,
+  "reviewCount": 7124,
+  "postageFlag": 0,
+  "availability": 1,
+  "mediumImageUrls": []
+ }
+]

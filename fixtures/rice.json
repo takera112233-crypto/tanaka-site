@@ -1,0 +1,62 @@
+[
+ {
+  "itemName": "サンプル 新米 10kg(5kg×2袋)",
+  "itemPrice": 5980,
+  "itemUrl": "https://example.com/rice/0",
+  "affiliateUrl": "https://example.com/rice/0?aff=sample",
+  "shopName": "サンプル店1",
+  "reviewAverage": 4.04,
+  "reviewCount": 3642,
+  "postageFlag": 1,
+  "availability": 1,
+  "mediumImageUrls": []
+ },
+ {
+  "itemName": "サンプル 無洗米 5kg",
+  "itemPrice": 3480,
+  "itemUrl": "https://example.com/rice/1",
+  "affiliateUrl": "https://example.com/rice/1?aff=sample",
+  "shopName": "サンプル店2",
+  "reviewAverage": 4.04,
+  "reviewCount": 2201,
+  "postageFlag": 0,
+  "availability": 1,
+  "mediumImageUrls": []
+ },
+ {
+  "itemName": "サンプル ブレンド米 20kg 5kg×4袋",
+  "itemPrice": 10980,
+  "itemUrl": "https://example.com/rice/2",
+  "affiliateUrl": "https://example.com/rice/2?aff=sample",
+  "shopName": "サンプル店3",
+  "reviewAverage": 4.23,
+  "reviewCount": 2383,
+  "postageFlag": 0,
+  "availability": 1,
+  "mediumImageUrls": []
+ },
+ {
+  "itemName": "サンプル 銘柄米 5kg",
+  "itemPrice": 3980,
+  "itemUrl": "https://example.com/rice/3",
+  "affiliateUrl": "https://example.com/rice/3?aff=sample",
+  "shopName": "サンプル店4",
+  "reviewAverage": 4.43,
+  "reviewCount": 5074,
+  "postageFlag": 0,
+  "availability": 1,
+  "mediumImageUrls": []
+ },
+ {
+  "itemName": "サンプル 国内産 10kg",
+  "itemPrice": 6280,
+  "itemUrl": "https://example.com/rice/4",
+  "affiliateUrl": "https://example.com/rice/4?aff=sample",
+  "shopName": "サンプル店5",
+  "reviewAverage": 4.45,
+  "reviewCount": 2981,
+  "postageFlag": 1,
+  "availability": 1,
+  "mediumImageUrls": []
+ }
+]

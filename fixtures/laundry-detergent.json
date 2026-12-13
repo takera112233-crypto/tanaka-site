@@ -1,0 +1,62 @@
+[
+ {
+  "itemName": "サンプル 洗濯洗剤 詰め替え 超特大 1220g×6個",
+  "itemPrice": 4980,
+  "itemUrl": "https://example.com/laundry-detergent/0",
+  "affiliateUrl": "https://example.com/laundry-detergent/0?aff=sample",
+  "shopName": "サンプル店1",
+  "reviewAverage": 4.62,
+  "reviewCount": 7648,
+  "postageFlag": 1,
+  "availability": 1,
+  "mediumImageUrls": []
+ },
+ {
+  "itemName": "サンプル 液体洗剤 詰替え 2.5kg 2袋",
+  "itemPrice": 3480,
+  "itemUrl": "https://example.com/laundry-detergent/1",
+  "affiliateUrl": "https://example.com/laundry-detergent/1?aff=sample",
+  "shopName": "サンプル店2",
+  "reviewAverage": 4.47,
+  "reviewCount": 7444,
+  "postageFlag": 0,
+  "availability": 1,
+  "mediumImageUrls": []
+ },
+ {
+  "itemName": "サンプル 濃縮洗剤 詰替え 790g×8個",
+  "itemPrice": 4280,
+  "itemUrl": "https://example.com/laundry-detergent/2",
+  "affiliateUrl": "https://example.com/laundry-detergent/2?aff=sample",
+  "shopName": "サンプル店3",
+  "reviewAverage": 4.29,
+  "reviewCount": 4090,
+  "postageFlag": 0,
+  "availability": 1,
+  "mediumImageUrls": []
+ },
+ {
+  "itemName": "サンプル 洗濯洗剤 1kg 6袋",
+  "itemPrice": 2980,
+  "itemUrl": "https://example.com/laundry-detergent/3",
+  "affiliateUrl": "https://example.com/laundry-detergent/3?aff=sample",
+  "shopName": "サンプル店4",
+  "reviewAverage": 4.64,
+  "reviewCount": 4019,
+  "postageFlag": 0,
+  "availability": 1,
+  "mediumImageUrls": []
+ },
+ {
+  "itemName": "サンプル 洗剤 詰め替え 1.6kg×4袋",
+  "itemPrice": 3980,
+  "itemUrl": "https://example.com/laundry-detergent/4",
+  "affiliateUrl": "https://example.com/laundry-detergent/4?aff=sample",
+  "shopName": "サンプル店5",
+  "reviewAverage": 4.07,
+  "reviewCount": 4939,
+  "postageFlag": 1,
+  "availability": 1,
+  "mediumImageUrls": []
+ }
+]

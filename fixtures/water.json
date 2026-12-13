@@ -1,0 +1,62 @@
+[
+ {
+  "itemName": "サンプル 天然水 2L×9本 ケース",
+  "itemPrice": 1180,
+  "itemUrl": "https://example.com/water/0",
+  "affiliateUrl": "https://example.com/water/0?aff=sample",
+  "shopName": "サンプル店1",
+  "reviewAverage": 4.08,
+  "reviewCount": 3098,
+  "postageFlag": 1,
+  "availability": 1,
+  "mediumImageUrls": []
+ },
+ {
+  "itemName": "サンプル ミネラルウォーター 500ml 48本 (24本×2ケース)",
+  "itemPrice": 2680,
+  "itemUrl": "https://example.com/water/1",
+  "affiliateUrl": "https://example.com/water/1?aff=sample",
+  "shopName": "サンプル店2",
+  "reviewAverage": 4.3,
+  "reviewCount": 8994,
+  "postageFlag": 0,
+  "availability": 1,
+  "mediumImageUrls": []
+ },
+ {
+  "itemName": "サンプル 天然水 2リットル 6本×2箱",
+  "itemPrice": 1580,
+  "itemUrl": "https://example.com/water/2",
+  "affiliateUrl": "https://example.com/water/2?aff=sample",
+  "shopName": "サンプル店3",
+  "reviewAverage": 4.57,
+  "reviewCount": 996,
+  "postageFlag": 0,
+  "availability": 1,
+  "mediumImageUrls": []
+ },
+ {
+  "itemName": "サンプル 軟水 2L 6本",
+  "itemPrice": 780,
+  "itemUrl": "https://example.com/water/3",
+  "affiliateUrl": "https://example.com/water/3?aff=sample",
+  "shopName": "サンプル店4",
+  "reviewAverage": 4.5,
+  "reviewCount": 8153,
+  "postageFlag": 0,
+  "availability": 1,
+  "mediumImageUrls": []
+ },
+ {
+  "itemName": "サンプル 天然水 550ml×24本",
+  "itemPrice": 1480,
+  "itemUrl": "https://example.com/water/4",
+  "affiliateUrl": "https://example.com/water/4?aff=sample",
+  "shopName": "サンプル店5",
+  "reviewAverage": 4.54,
+  "reviewCount": 7025,
+  "postageFlag": 1,
+  "availability": 1,
+  "mediumImageUrls": []
+ }
+]
